@@ -23,7 +23,7 @@ No existe conector de LinkedIn para candidatos ni de InfoJobs (comprobado el 16-
 Están en esta carpeta (`busqueda-de-practicas/`) y no se suben a GitHub, porque llevan datos personales y el repo es público:
 
 | Documento | Fichero | Uso |
-|---|---|---|
+| --- | --- | --- |
 | Perfil maestro | `perfil-maestro.md` | Fuente única: todo lo que sé hacer. De aquí sale cada CV y cada carta |
 | CV general | `cv/cv-general.md` y `cv/CV_JoseAntonio_PastorRivera.pdf` | El que se adjunta si no hay tiempo de adaptar |
 | Candidaturas | `candidaturas/<empresa>-<puesto>/` | Ficha de la oferta, CV y carta adaptados y respuestas |
