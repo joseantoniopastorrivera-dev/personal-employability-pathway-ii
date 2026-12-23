@@ -14,7 +14,7 @@ Guía corta para que cualquier sesión de Claude (Code o Cowork) sepa cómo ayud
 
 1. **Conector de Indeed** (`search_jobs`, `get_job_details`). Solo lee ofertas; no envía nada.
 2. **Alertas por correo de LinkedIn e InfoJobs**, leídas con el conector de Gmail. Las alertas las creo yo una vez en cada portal; Claude solo lee los correos.
-3. **Navegador con mi sesión iniciada** (en Claude Code, la skill `/browse`; en Cowork, el navegador que tenga disponible) para abrir una oferta concreta de LinkedIn o InfoJobs y leerla. Pocas páginas, despacio y conmigo delante: nada de recorrer cientos de resultados ni de extraer datos en masa.
+3. **Navegador con mi sesión iniciada** (en Claude Code, la extensión Claude in Chrome; en Cowork, el navegador que tenga disponible) para abrir una oferta concreta de LinkedIn o InfoJobs y leerla. Pocas páginas, despacio y conmigo delante: nada de recorrer cientos de resultados ni de extraer datos en masa.
 
 No existe conector de LinkedIn para candidatos ni de InfoJobs (comprobado el 16-11-2026; el único de LinkedIn es «Hiring Pro», que es para empresas que publican ofertas).
 
@@ -29,9 +29,9 @@ Están en esta carpeta (`busqueda-de-practicas/`) y no se suben a GitHub, porque
 | Candidaturas | `candidaturas/<empresa>-<puesto>/` | Ficha de la oferta, CV y carta adaptados y respuestas |
 | Seguimiento | `seguimiento.md` | Estado de cada candidatura |
 
-El trabajo lo hacen las tres skills del plugin `candidaturas` (repo `claude-code-skills`): `analizar-oferta`, `adaptar-cv-y-carta` y `preparar-candidatura`.
+El trabajo lo hacen las tres skills del plugin `job-applications` (repo `claude-code-skills`): `analyze-job-offer`, `tailor-cv-and-cover-letter` y `prepare-application`.
 
-Como ejemplo de carta en inglés queda `C:\dev\ingles-profesional\session-2-cv-cover-letter-and-job-interviews\cover-letter-indra.md`.
+Como ejemplo de carta en inglés queda `C:\dev\professional-english\session-2-cv-cover-letter-and-job-interviews\cover-letter-indra.md`.
 
 Perfiles: LinkedIn `https://www.linkedin.com/in/jose-antonio-pastor-rivera` · GitHub `joseantoniopastorrivera-dev`.
 
@@ -40,7 +40,7 @@ Perfiles: LinkedIn `https://www.linkedin.com/in/jose-antonio-pastor-rivera` · G
 1. Buscar ofertas nuevas en las tres fuentes con los criterios de arriba.
 2. Filtrar y presentarme una tabla: empresa, puesto, zona o remoto, requisitos clave, encaje con mi perfil (alto / medio / bajo), enlace y fecha.
 3. **Yo elijo** a cuáles me presento.
-4. Por cada oferta elegida, preparar una carpeta `busqueda-de-practicas/candidaturas/<empresa>-<puesto>/` con la carta adaptada y las respuestas a las preguntas del formulario.
+4. Por cada oferta elegida, preparar una carpeta `busqueda-de-practicas/candidaturas/<empresa>-<puesto>/` con la ficha de la oferta, el CV y la carta adaptados y las respuestas a las preguntas del formulario.
 5. Si la candidatura es por formulario web, Claude puede abrirlo y dejarlo relleno **sin enviar**. Yo reviso y pulso «Enviar».
 6. Apuntar el resultado en `busqueda-de-practicas/seguimiento.md` (empresa, puesto, enlace, fecha, estado).
 
