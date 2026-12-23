@@ -77,7 +77,7 @@ npx markdownlint-cli2 "**/*.md"
 
 ## Related repositories
 
-The business idea grows from a real project: the Telegram bot in [`diabetes-tracker-app`](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app).
+The business idea comes from a real project: the Telegram bot in [`diabetes-tracker-app`](https://github.com/joseantoniopastorrivera-dev/diabetes-tracker-app).
 
 ---
 
